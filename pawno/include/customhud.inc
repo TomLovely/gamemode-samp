@@ -251,7 +251,7 @@ cmd:hud(playerid, params[])
 }
 cmd:cv(playerid, params[])
 {
-    if(sscanf(params, "ii", params[0], params[1])) return SendClientMessage(playerid, -1, "Используйте: /cv 100 100");
+    if(sscanf(params, "ii", params[0], params[1])) return SendClientMessage(playerid, -1, "ใช้: /cv 100 100");
     SetTimeoutChatDissappearTime(playerid, params[0], params[1]);
     return 1;
 }

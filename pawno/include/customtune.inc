@@ -481,7 +481,7 @@ stock SetVehicleMassTurn(veh, Float:mass)
 		UpdateVehHandling(i, veh);
 	}
 }
-// макс скорость одной передачи 5.0 - 150.0
+// ความเร็วสูงสุดของเกียร์เดียว 5.0 - 150.0
 stock SetVehicleMaxSpeed(veh, Float:max)
 {
 	g_VehUsesHandling[veh] = true;
@@ -581,7 +581,7 @@ stock SetVehicleSuspensionLower(veh, Float:coef)
 		UpdateVehHandling(i, veh);
 	}
 }
-//дефолт тюнинг кастомный
+//ชุดแต่งแบบกำหนดเองเริ่มต้น
 stock ResetVehileComponentsDefault(veh)
 {
 	g_VehUsesCustomComponents[veh] = true;
