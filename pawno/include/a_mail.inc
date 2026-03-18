@@ -6,7 +6,7 @@
 new Mail_Header[] = "<p style=\"text-align: center;\"><img src=\"http://flin-rp.com/_donate/_proxy/img/flin_logo_horizontal.png\" alt=\"Flin Mobile\" width=\"\200\" height=\"85\" /></p><p style=\"text-align: left;\">",
     Mail_Footer[] = "</p><p style=\"text-align: center;\">Flin Mobile 2018-2022</p>";
 
-//Mail_Header + Ник: <strong>%s</strong><br />Код: <strong>%d</strong> + Mail_Footer
+//Mail_Header + ชื่อเล่น: <strong>%s</strong><br />รหัส: <strong>%d</strong> + Mail_Footer
 
 static mailstr[1024];
 
@@ -76,19 +76,19 @@ stock StringURLEncode(text[], size = sizeof(text)) for(new i, l = strlen(text); 
 }
 
 /*
-format(string, sizeof(string), "<body>Ник: %s<br>IP: %s<br>Код доступа: %i</body>", PlayerInfo[playerid][pNames], PlayerInfo[playerid][pIP], rand);
+format(string, sizeof(string), "<body>ชื่อเล่น: %s<br>IP: %s<br>รหัสยืนยัน: %i</body>", PlayerInfo[playerid][pNames], PlayerInfo[playerid][pIP], rand);
 SendMail(PlayerInfo[playerid][pEmail], ""NAME_SAIT"", ""NAME_SAIT"", string, "b5b834bt");
 
 
-Андрей Шаров, [14.11.2022 16:44]
-format(string, sizeof(string), "Сервер отправки email: %s", (!mailonlog) ? ("Выкл") : (mailonlog == 1) ? ("TemaSM") : ("srv00.com"));
-      SPD(playerid, 1237, DSL, string, ""WHITE"1. Выкл\n2. TemaSM\n3. srv00.com", "Принять", "Закрыть");
+อันเดรย์ ชารอฟ, [14.11.2022 16:44]
+format(string, sizeof(string), "เซิร์ฟเวอร์ส่งอีเมล: %s", (!mailonlog) ? ("ปิด") : (mailonlog == 1) ? ("TemaSM") : ("srv00.com"));
+      SPD(playerid, 1237, DSL, string, ""WHITE"1. ปิด\n2. TemaSM\n3. srv00.com", "ตกลง", "ปิด");
 
-Андрей Шаров, [14.11.2022 16:45]
+อันเดรย์ ชารอฟ, [14.11.2022 16:45]
 DLG(1237, playerid, response, listitem, inputtext[])
 {
     if(!response) return callcmd::apanel(playerid);
-    if(!(0 <= listitem <= 2)) return SPD(playerid, 1237, DSL, ""SERVER"Панель администратора", ""WHITE"1. Выкл\n2. TemaSM\n3. srv00.com", "Принять", "Закрыть");
+    if(!(0 <= listitem <= 2)) return SPD(playerid, 1237, DSL, ""SERVER"แผงผู้ดูแลระบบ", ""WHITE"1. ปิด\n2. TemaSM\n3. srv00.com", "ตกลง", "ปิด");
     mailonlog = listitem;
     SQLN("UPDATE setserver SET mailonlog = '%i'", mailonlog);
   SALS("%s mail %i", PlayerInfo[playerid][pNames], mailonlog);
@@ -96,11 +96,11 @@ DLG(1237, playerid, response, listitem, inputtext[])
 }
 
 
-Андрей Шаров, [14.11.2022 16:44]
-format(string, sizeof(string), "Сервер отправки email: %s", (!mailonlog) ? ("Выкл") : (mailonlog == 1) ? ("TemaSM") : ("srv00.com"));
-      SPD(playerid, 1237, DSL, string, ""WHITE"1. Выкл\n2. TemaSM\n3. srv00.com", "Принять", "Закрыть");
+อันเดรย์ ชารอฟ, [14.11.2022 16:44]
+format(string, sizeof(string), "เซิร์ฟเวอร์ส่งอีเมล: %s", (!mailonlog) ? ("ปิด") : (mailonlog == 1) ? ("TemaSM") : ("srv00.com"));
+      SPD(playerid, 1237, DSL, string, ""WHITE"1. ปิด\n2. TemaSM\n3. srv00.com", "ตกลง", "ปิด");
 
-Андрей Шаров, [14.11.2022 16:45]
+อันเดรย์ ชารอฟ, [14.11.2022 16:45]
 if(mailonlog == 1)
       {
           format(string, sizeof(string), "%i", rand);
@@ -108,7 +108,7 @@ if(mailonlog == 1)
       }
       else
       {
-        format(string, sizeof(string), "<body>Ник: %s<br>IP: %s<br>Код доступа: %i</body>", PlayerInfo[playerid][pNames], PlayerInfo[playerid][pIP], rand);
+        format(string, sizeof(string), "<body>ชื่อเล่น: %s<br>IP: %s<br>รหัสยืนยัน: %i</body>", PlayerInfo[playerid][pNames], PlayerInfo[playerid][pIP], rand);
         SendMail(PlayerInfo[playerid][pEmail], ""NAME_SAIT"", ""NAME_SAIT"", string, "b5b834bt");
       }
 */

@@ -1096,17 +1096,17 @@ public a_OnVehicleWeaponTimer(vehicleid)
 /*GetTargetVehicleID(playerid)
 {
     new
-        Float: fCX, Float: fCY, Float: fCZ, // Координаты камеры
-        Float: fVX, Float: fVY, Float: fVZ, // Координаты вектора
-        Float: fPX, Float: fPY, Float: fPZ, // Координаты vehicle, для вычисления того vehicle, на которого нацелен игрок
-        Float: shotX, Float: shotY, Float: shotZ; // Координаты области, в которую будет произведен выстрел
+        Float: fCX, Float: fCY, Float: fCZ, // พิกัดกล้อง
+        Float: fVX, Float: fVY, Float: fVZ, // พิกัดเวกเตอร์
+        Float: fPX, Float: fPY, Float: fPZ, // พิกัดของรถ เพื่อคำนวณว่าผู้เล่นกำลังเล็งรถคันใด
+        Float: shotX, Float: shotY, Float: shotZ; // พิกัดพื้นที่ที่จะเกิดการยิง
 
     //foreach(new i: Vehicle)
     foreach (new i : PlayerVehiclesStream[playerid])
     {
-        //if IsVehicleStreamedIn(i, playerid) *then // Проверка, находится ли игрок в зоне стрима vehicle, который целится
+        //if IsVehicleStreamedIn(i, playerid) *then // ตรวจสอบว่าผู้เล่นอยู่ในระยะสตรีมของรถที่กำลังถูกเล็งหรือไม่
         //{
-            GetVehiclePos(i, fPX, fPY, fPZ); // Узнаём координаты vehicle, в которого возможно целятся
+            GetVehiclePos(i, fPX, fPY, fPZ); // ดึงพิกัดของรถที่อาจกำลังถูกเล็ง
 
             if GetPlayerDistanceFromPoint(playerid, fPX, fPY, fPZ) <= 20.0 *then
             {
@@ -1128,17 +1128,17 @@ public a_OnVehicleWeaponTimer(vehicleid)
 GetTargetPlayerID(playerid)
 {
     new
-        Float: fCX, Float: fCY, Float: fCZ, // Координаты камеры
-        Float: fVX, Float: fVY, Float: fVZ, // Координаты вектора
-        Float: fPX, Float: fPY, Float: fPZ, // Координаты игрока, для вычисления того игрока, на которого нацелен игрок
-        Float: shotX, Float: shotY, Float: shotZ; // Координаты области, в которую будет произведен выстрел
+        Float: fCX, Float: fCY, Float: fCZ, // พิกัดกล้อง
+        Float: fVX, Float: fVY, Float: fVZ, // พิกัดเวกเตอร์
+        Float: fPX, Float: fPY, Float: fPZ, // พิกัดของผู้เล่น เพื่อคำนวณว่าผู้เล่นกำลังเล็งใคร
+        Float: shotX, Float: shotY, Float: shotZ; // พิกัดพื้นที่ที่จะเกิดการยิง
 
     //foreach(new i: Player)
     foreach (new i : PlayerPlayersStream[playerid])
     {
-        //if IsPlayerStreamedIn(i, playerid) *then // Проверка, находится ли игрок в зоне стрима игрока, который целится
+        //if IsPlayerStreamedIn(i, playerid) *then // ตรวจสอบว่าผู้เล่นอยู่ในระยะสตรีมของผู้เล่นที่กำลังถูกเล็งหรือไม่
         //{
-            GetPlayerPos(i, fPX, fPY, fPZ); // Узнаём координаты игрока, в которого возможно целятся
+            GetPlayerPos(i, fPX, fPY, fPZ); // ดึงพิกัดของผู้เล่นที่อาจกำลังถูกเล็ง
 
             if GetPlayerDistanceFromPoint(playerid, fPX, fPY, fPZ) <= 20.0 *then
             {

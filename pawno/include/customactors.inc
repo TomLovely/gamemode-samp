@@ -2,8 +2,8 @@
 
 /*
 
-SetActorPos - не работает когда актёр помещён в авто
-Обязательно надо проверять ид актёра на валидность перед использованием функций (IsActorValid)
+SetActorPos - ไม่ทำงานเมื่อวางนักแสดงไว้ในรถ
+ต้องตรวจสอบความถูกต้องของ ID นักแสดงก่อนใช้ฟังก์ชันเสมอ (IsActorValid)
 
 * puts actor in vehicle (seat = seat in PutPlayerInVehicle)
 stock PutActorInVehicle(actorid, vehicleid, seat)
@@ -14,7 +14,7 @@ stock GetActorVehicleID(actorid)
 * removes actor from vehicle
 stock RemoveActorFromVehicle(actorid)
 
-* использует перехваты:
+* ใช้ hooks:
 OnGameModeInit
 OnActorStreamIn
 OnActorStreamOut
@@ -22,7 +22,7 @@ OnPlayerUpdate
 ORPC
 CreateActor
 
-* использует итераторы:
+* ใช้ iterators:
 g_itStreamedPlayers
 
 */

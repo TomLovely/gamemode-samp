@@ -3,7 +3,7 @@
     Author:    ziggi
     Thanks:
         AirKite for component names
-        JernejL и Y_Less for components data (fixes.inc)
+        JernejL และ Y_Less for components data (fixes.inc)
 */
 /*
     The MIT License (MIT)

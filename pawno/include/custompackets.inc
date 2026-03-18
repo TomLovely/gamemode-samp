@@ -1,6 +1,6 @@
 #define CUSTOM_PACKET_VERSION	0x4
 
-const CUSTOM_PACKET_SYSTEM = 242; // для кастомной системы пакетов
+const CUSTOM_PACKET_SYSTEM = 242; // สำหรับระบบแพ็กเก็ตแบบกำหนดเอง
 #define CUSTOM_PACKET_DRIFT_STATUS   1   // internal IDs
 
 forward OnPlayerDriftStatusChanged(playerid, status);
@@ -13,7 +13,7 @@ IPacket:CUSTOM_PACKET_SYSTEM(playerid, BitStream:bs)
 	
 	switch(packetid)
 	{
-		case CUSTOM_PACKET_DRIFT_STATUS: // иды пакетов
+		case CUSTOM_PACKET_DRIFT_STATUS: // ID ของแพ็กเก็ต
 		{
 			new status;
 			BS_ReadUint8(bs, status);
